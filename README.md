@@ -1,4 +1,4 @@
-## Hey there! 👋
+## Hey Stranger! 👋
 
 I'm **Sarath**, a Full-Stack Developer based in **India**.
 
